@@ -1,4 +1,87 @@
-# Frontend-tienda-Vit
+🛍️ Frontend — Tienda VIT
+
+Interfaz web profesional desarrollada con React + Vite, totalmente integrada al backend Tienda VIT.
+Incluye: autenticación, catálogo, carrito, compras, historial, chatbot IA y panel administrativo.
+
+🚀 Funcionalidades Implementadas
+✔️ HU-001 / HU-002 – Inicio de Sesión y Registro
+
+Login con JWT, consumo directo del backend
+
+Ojo para mostrar/ocultar contraseña
+
+Registro con nombre, apellido, celular, provincia, email
+
+Validaciones visuales + mensajes de error
+
+Redirección automática tras iniciar sesión
+
+✔️ HU-003 – Perfil del Usuario
+
+Visualizar datos personales
+
+Sesión persistente
+
+Cierre de sesión con limpieza total del localStorage
+
+🛍️ HU-005 – Catálogo / Productos
+
+Listado completo desde /api/products/filter
+
+Filtros por nombre, categoría, precio
+
+Vista detallada del producto
+
+Componentes visuales profesionales con tu paleta:
+
+#0e172a, #2484c6, #ffffff, #6b6b6b
+
+🛒 HU-006 – Gestión del Carrito (Cliente)
+
+Añadir productos
+
+Actualizar cantidades
+
+Eliminar ítems
+
+Validación de stock en tiempo real
+
+Totales automáticos
+
+📦 HU-009 – Historial de Compras
+
+Consulta paginada desde /orders/history
+
+Vista detallada de cada compra
+
+🤖 HU-010 – Chatbot IA
+
+Widget flotante tipo WhatsApp
+
+Envia preguntas al backend /chatbot
+
+Sugerencias automáticas
+
+Respuestas de IA + fallback “habla con un asesor por WhatsApp”
+
+🧑‍💼 Panel Administrador
+
+CRUD de productos
+
+Gestión de categorías
+
+Solo accesible con rol = admin
+
+🎨 Tecnologías Utilizadas
+Área	Tecnología
+Framework	React + Vite
+Estilo	CSS puro + Flex/Grid
+Estado Global	React Context API
+Llamadas a API	Axios
+UI Moderno	Tarjetas, botones gradientes, dark/light base
+Seguridad	Tokens JWT + protección de rutas
+IA	Conexión con /api/chatbot
+
 Paleta de colores
 
 #0e172a (fondo/primario oscuro)
